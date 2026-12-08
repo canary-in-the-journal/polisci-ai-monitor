@@ -1,0 +1,27 @@
+:root {
+  --surface-1: #ffffff; --page: #f9f9f9; --ink: #191919; --ink-2: #666666;
+  --grid: #e7e7e7; --border: rgba(11,11,11,0.10);
+}
+body { background: var(--page); color: var(--ink); font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin: 8px 0 20px; }
+.tile { background: var(--surface-1); border: 1px solid var(--border); border-radius: 8px; padding: 12px 14px; }
+.tile .label { color: var(--ink-2); font-size: 0.85rem; }
+.tile .value { font-size: 1.7rem; font-weight: 600; line-height: 1.2; }
+.tile .sub { color: var(--ink-2); font-size: 0.8rem; }
+.panel { background: var(--surface-1); border: 1px solid var(--border); border-radius: 8px; padding: 12px 14px; margin-bottom: 18px; }
+.caveat { border-left: 4px solid #666666; background: #f1f1f1; padding: 10px 14px; margin: 6px 0 18px; font-size: 0.93rem; }
+.demo-banner { background: #fbb315; color: #0b0b0b; font-weight: 600; padding: 10px 14px; border-radius: 6px; margin-bottom: 14px; }
+.filters { display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-end; }
+.filters > div { min-width: 200px; }
+.small-note { color: var(--ink-2); font-size: 0.85rem; }
+table.dataTable td, table.dataTable th { font-variant-numeric: tabular-nums; }
+/* layout fixes: no sideways page scroll, no scroll traps inside charts */
+main, .content { overflow-x: clip; }
+.cell-output-display { max-width: 100%; overflow: visible; }
+.html-widget { max-width: 100%; }
+.table-wrap { overflow-x: auto; margin: 6px 0 4px; }
+.cov-table { border-collapse: collapse; font-size: 0.9rem; font-variant-numeric: tabular-nums; min-width: 520px; }
+.cov-table th, .cov-table td { padding: 4px 10px; border-bottom: 1px solid #e7e7e7; text-align: right; }
+.cov-table th:first-child, .cov-table td:first-child { text-align: left; }
+.cov-table th { color: #666666; font-weight: 600; }
+@media (max-width: 700px) { .tile .value { font-size: 1.35rem; } .filters > div { min-width: 140px; } }

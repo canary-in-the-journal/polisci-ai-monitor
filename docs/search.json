@@ -1,0 +1,72 @@
+[
+  {
+    "objectID": "methods.html",
+    "href": "methods.html",
+    "title": "Methods & limitations",
+    "section": "",
+    "text": "For each research article published since 2020 in 33 political science journals, we retrieve the full text through the university library’s licensed access or an open-access copy. We extract the body text, excluding the abstract, references, notes, acknowledgments, funding and data statements, appendices, tables, figure captions and publisher boilerplate. Extraction is automated and imperfect (see below).\nStage 1. We draw 3 non-overlapping passages of 500 words at random positions in the body text. Each article’s positions come from a fixed seed, so reruns reproduce them. Each passage is sent to the Pangram AI-text detector (model pangram-4.1; versions observed: 4.1).\nStage 2. If any passage has a score above 0, the article’s full body text is scored as well.\nScore. Pangram splits text into windows and labels each one Human written, AI-assisted or AI-generated, with a confidence of low, medium or high. A passage’s or article’s score is the share of its words that fall in windows labelled AI-generated or AI-assisted with at least medium confidence. It runs from 0 to 1. Low-confidence windows are ignored. In our pilot they were mostly short fragments such as leftover table or equation text. An article’s score is its stage-2 full-text score when stage 2 ran, and otherwise the mean of its stage-1 passage scores.\nPublished figures.\n\nn: the number of scored articles in a cell.\nMean score: the average article score.\nShare non-zero: the share of scored articles with a score above 0.\nCoverage: scored articles as a share of the research articles indexed in Crossref for that journal and year."
+  },
+  {
+    "objectID": "methods.html#what-is-measured",
+    "href": "methods.html#what-is-measured",
+    "title": "Methods & limitations",
+    "section": "",
+    "text": "For each research article published since 2020 in 33 political science journals, we retrieve the full text through the university library’s licensed access or an open-access copy. We extract the body text, excluding the abstract, references, notes, acknowledgments, funding and data statements, appendices, tables, figure captions and publisher boilerplate. Extraction is automated and imperfect (see below).\nStage 1. We draw 3 non-overlapping passages of 500 words at random positions in the body text. Each article’s positions come from a fixed seed, so reruns reproduce them. Each passage is sent to the Pangram AI-text detector (model pangram-4.1; versions observed: 4.1).\nStage 2. If any passage has a score above 0, the article’s full body text is scored as well.\nScore. Pangram splits text into windows and labels each one Human written, AI-assisted or AI-generated, with a confidence of low, medium or high. A passage’s or article’s score is the share of its words that fall in windows labelled AI-generated or AI-assisted with at least medium confidence. It runs from 0 to 1. Low-confidence windows are ignored. In our pilot they were mostly short fragments such as leftover table or equation text. An article’s score is its stage-2 full-text score when stage 2 ran, and otherwise the mean of its stage-1 passage scores.\nPublished figures.\n\nn: the number of scored articles in a cell.\nMean score: the average article score.\nShare non-zero: the share of scored articles with a score above 0.\nCoverage: scored articles as a share of the research articles indexed in Crossref for that journal and year."
+  },
+  {
+    "objectID": "methods.html#what-it-does-not-show",
+    "href": "methods.html#what-it-does-not-show",
+    "title": "Methods & limitations",
+    "section": "What it does not show",
+    "text": "What it does not show\n\nA score is a detector output, not evidence of misconduct or of AI use by any author. Pangram reports low false-positive rates in its own evaluations. At the scale of thousands of articles, however, even a small false-positive rate produces some non-zero scores on purely human text. Academic prose is also formulaic in ways that can resemble model output.\nFalse negatives. Text that was AI-generated and then edited, paraphrased or “humanized” may not be detected. A zero score does not certify human authorship.\nLegitimate uses are included. AI-assisted editing for grammar or translation, which many journals permit when disclosed, may be labelled AI-assisted.\nSampling. Stage 1 reads only 3 × 500 words per article. An article with AI-written text outside the sampled passages scores zero unless stage 2 runs.\nCoverage. Articles we could not retrieve or extract are missing, and missingness is not random. It varies by publisher, journal and year. Check coverage before comparing cells.\nExtraction errors. PDF extraction can leave in headers, footnotes, equations or table fragments, or drop real text. Either can shift scores.\nDetector drift. Pangram updates its models. Scores from different model versions may not be strictly comparable. The versions used are listed above.\nPublication timing. The year is the Crossref issue date (the earliest of print or online publication). Articles may have been written years before they were published."
+  },
+  {
+    "objectID": "methods.html#why-we-dont-name-names",
+    "href": "methods.html#why-we-dont-name-names",
+    "title": "Methods & limitations",
+    "section": "Why we don’t name names",
+    "text": "Why we don’t name names\nWe are tracking the AI pollution in political science here. We are not giving you witch-hunting / normalizing bastards on both sides of the aisle grist for your gristly mills.\nPut differently, you will not find identifying information on authors, papers, DOIs, or anything else here. Article-level results would be abused by two audiences, neither of which can be trusted.\nIf it went to the virulently anti-AI asshats: You would just start accusing your colleagues with some grandiose, self-aggrandizing, self-righteous bullshit. Treating the output of a probabilistic detector as a verdict on a human being’s integrity is uglier than the worst abusers of it. Every caveat on this website warns against these types of interpretations, and you blundering pack of nincompoops are those least likely to read the caveats. At the scale we’re dealing with here, false positives are a certainty, not a risk, and the people they land on are real (most-likely decent, funny, and kind) humans.\nIf it went to the knuckle-dragging, trend-chasing, pro-AI tech bros: You would either read the list as proof that the future is automated, or proof that research is doing great. Zeroes don’t mean the air isn’t polluted, and “everyone does it” is not validation, you equally buffoonish pack of buffoons.\nSummarizing bluntly, you’re all asshats. Those swine with a stake in normalising these tools are no more reliable interpreters of individual scores than those with a stake in punishing them. Both sides would turn a measure of our environment into a measure of individuals, and both would abuse it, you pack of absolute swindlers.\nThe point is to track the pollution. This is happening, it’s happening fast, and this is, for a whisper in time at least, a tracker of its penetration. If you want to name names, look in the mirror. Or better yet, listen to the tolling bell, you for-thee-it-tolls swabs."
+  },
+  {
+    "objectID": "methods.html#privacy",
+    "href": "methods.html#privacy",
+    "title": "Methods & limitations",
+    "section": "Privacy",
+    "text": "Privacy\nOnly aggregates are published, by journal × subfield × year and roll-ups of those cells. No titles, DOIs, authors or article-level scores are released. Cells with fewer than 10 scored articles are suppressed. Roll-ups include only articles in published cells, so a suppressed cell cannot be recovered by subtraction."
+  },
+  {
+    "objectID": "methods.html#subfields",
+    "href": "methods.html#subfields",
+    "title": "Methods & limitations",
+    "section": "Subfields",
+    "text": "Subfields\nSubfields are assigned per journal; general-interest journals form their own category. The list is in journals.csv.\n\nLast updated 2026-12-08."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "AI-text detector scores in political science journals",
+    "section": "",
+    "text": "How to read this page. Scores are outputs of a commercial AI-text detector (Pangram) applied to samples of published article text. They are not proof that any author used AI. Detectors produce false positives and false negatives, only part of each article is sampled, and not every article could be retrieved. Only aggregates are shown; score cells with fewer than 10 scored articles are suppressed. See Methods & limitations."
+  },
+  {
+    "objectID": "index.html#coverage-what-has-been-scored-so-far",
+    "href": "index.html#coverage-what-has-been-scored-so-far",
+    "title": "AI-text detector scores in political science journals",
+    "section": "Coverage: what has been scored so far",
+    "text": "Coverage: what has been scored so far\nScoring depends on retrieving each article’s full text. Retrieval varies sharply by publisher, so check coverage before comparing journals or years. Counts in this section are never suppressed.\n\n\n\n\n\n\n\n\n\n\n\nPublisher\n\n\nJournals\n\n\nIndexed\n\n\nScored\n\n\nRetrieval failed\n\n\nCoverage\n\n\n\n\n\n\nCambridge University Press\n\n\n7\n\n\n3,108\n\n\n671\n\n\n1\n\n\n21.6%\n\n\n\n\nNow Publishers\n\n\n1\n\n\n121\n\n\n15\n\n\n7\n\n\n12.4%\n\n\n\n\nSpringer\n\n\n2\n\n\n866\n\n\n107\n\n\n51\n\n\n12.4%\n\n\n\n\nOxford University Press\n\n\n2\n\n\n1,153\n\n\n106\n\n\n83\n\n\n9.2%\n\n\n\n\nMIT Press\n\n\n1\n\n\n170\n\n\n12\n\n\n13\n\n\n7.2%\n\n\n\n\nWiley\n\n\n4\n\n\n1,522\n\n\n93\n\n\n7\n\n\n6.1%\n\n\n\n\nUniversity of Chicago Press\n\n\n1\n\n\n1,072\n\n\n40\n\n\n180\n\n\n3.7%\n\n\n\n\nTaylor & Francis\n\n\n3\n\n\n1,063\n\n\n24\n\n\n152\n\n\n2.3%\n\n\n\n\nCity University of New York\n\n\n1\n\n\n202\n\n\n2\n\n\n29\n\n\n1.0%\n\n\n\n\nElsevier\n\n\n1\n\n\n722\n\n\n7\n\n\n0\n\n\n1.0%\n\n\n\n\nJohns Hopkins University Press\n\n\n1\n\n\n421\n\n\n4\n\n\n56\n\n\n1.0%\n\n\n\n\nSAGE\n\n\n8\n\n\n3,407\n\n\n32\n\n\n349\n\n\n0.9%\n\n\n\n\nCambridge University Press / Johns Hopkins\n\n\n1\n\n\n50\n\n\n0\n\n\n0\n\n\n0.0%\n\n\n\n\n\n\nCoverage = scored articles ÷ indexed research articles (excluding items too short to be research articles). Several publishers block automated downloads. Coverage for them will stay low until library text-mining access is arranged.\n\n\nCoverage by journal and year"
+  },
+  {
+    "objectID": "index.html#detector-scores",
+    "href": "index.html#detector-scores",
+    "title": "AI-text detector scores in political science journals",
+    "section": "Detector scores",
+    "text": "Detector scores\nOnly cells with at least 10 scored articles are shown. With coverage this uneven, the score charts below describe the articles retrieved so far, not each journal as a whole.\n\nTrends by subfield\n\nShare of articles with a non-zero scoreMean detector score\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nJournal × year\nGrey cells are suppressed (fewer than 10 scored articles). Journals are grouped by subfield, top to bottom: General, American, Comparative, International relations, Theory, Methods. Hover for details.\n\nShare non-zeroMean score"
+  },
+  {
+    "objectID": "index.html#explore-by-journal",
+    "href": "index.html#explore-by-journal",
+    "title": "AI-text detector scores in political science journals",
+    "section": "Explore by journal",
+    "text": "Explore by journal\nFilter by subfield, journal and year. The chart and table update together. Each line is one journal, coloured by subfield.\n\n\n\n\n\nSubfield\n\n\n\n\n\n\n\n\nJournal\n\n\n\n\n\n\n\n\nYear\n\n\n\n2023\n\n\n\n2024\n\n\n\n2025\n\n\n\n2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nAggregate data: aggregates.csv (journal × subfield × year cells and roll-ups; suppressed cells have blank values). Roll-ups (subfield, year, overall) include only articles in publishable journal-year cells."
+  }
+]
