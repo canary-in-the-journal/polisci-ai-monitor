@@ -39,7 +39,7 @@
     "href": "methods.html#subfields",
     "title": "Methods & limitations",
     "section": "Subfields",
-    "text": "Subfields\nSubfields are assigned per journal; general-interest journals form their own category. The list is in journals.csv.\n\nLast updated 2026-12-08."
+    "text": "Subfields\nSubfields are assigned per journal; general-interest journals form their own category. The list is in journals.csv.\n\nLast updated 2026-12-09."
   },
   {
     "objectID": "index.html",
@@ -53,7 +53,7 @@
     "href": "index.html#coverage-what-has-been-scored-so-far",
     "title": "AI-text detector scores in political science journals",
     "section": "Coverage: what has been scored so far",
-    "text": "Coverage: what has been scored so far\nScoring depends on retrieving each article’s full text. Retrieval varies sharply by publisher, so check coverage before comparing journals or years. Counts in this section are never suppressed.\n\n\n\n\n\n\n\n\n\n\n\nPublisher\n\n\nJournals\n\n\nIndexed\n\n\nScored\n\n\nRetrieval failed\n\n\nCoverage\n\n\n\n\n\n\nCambridge University Press\n\n\n7\n\n\n3,108\n\n\n671\n\n\n1\n\n\n21.6%\n\n\n\n\nNow Publishers\n\n\n1\n\n\n121\n\n\n15\n\n\n7\n\n\n12.4%\n\n\n\n\nSpringer\n\n\n2\n\n\n866\n\n\n107\n\n\n51\n\n\n12.4%\n\n\n\n\nOxford University Press\n\n\n2\n\n\n1,153\n\n\n106\n\n\n83\n\n\n9.2%\n\n\n\n\nMIT Press\n\n\n1\n\n\n170\n\n\n12\n\n\n13\n\n\n7.2%\n\n\n\n\nWiley\n\n\n4\n\n\n1,522\n\n\n93\n\n\n7\n\n\n6.1%\n\n\n\n\nUniversity of Chicago Press\n\n\n1\n\n\n1,072\n\n\n40\n\n\n180\n\n\n3.7%\n\n\n\n\nTaylor & Francis\n\n\n3\n\n\n1,063\n\n\n24\n\n\n152\n\n\n2.3%\n\n\n\n\nCity University of New York\n\n\n1\n\n\n202\n\n\n2\n\n\n29\n\n\n1.0%\n\n\n\n\nElsevier\n\n\n1\n\n\n722\n\n\n7\n\n\n0\n\n\n1.0%\n\n\n\n\nJohns Hopkins University Press\n\n\n1\n\n\n421\n\n\n4\n\n\n56\n\n\n1.0%\n\n\n\n\nSAGE\n\n\n8\n\n\n3,407\n\n\n32\n\n\n349\n\n\n0.9%\n\n\n\n\nCambridge University Press / Johns Hopkins\n\n\n1\n\n\n50\n\n\n0\n\n\n0\n\n\n0.0%\n\n\n\n\n\n\nCoverage = scored articles ÷ indexed research articles (excluding items too short to be research articles). Several publishers block automated downloads. Coverage for them will stay low until library text-mining access is arranged.\n\n\nCoverage by journal and year"
+    "text": "Coverage: what has been scored so far\nScoring depends on retrieving each article’s full text. Retrieval varies sharply by publisher, so check coverage before comparing journals or years. Counts in this section are never suppressed.\n\n\n\n\n\n\n\n\n\n\n\nPublisher\n\n\nJournals\n\n\nIndexed\n\n\nScored\n\n\nRetrieval failed\n\n\nCoverage\n\n\n\n\n\n\nCity University of New York\n\n\n1\n\n\n202\n\n\n101\n\n\n41\n\n\n50.5%\n\n\n\n\nCambridge University Press\n\n\n7\n\n\n3,108\n\n\n1,025\n\n\n1\n\n\n33.1%\n\n\n\n\nSpringer\n\n\n2\n\n\n866\n\n\n226\n\n\n71\n\n\n26.2%\n\n\n\n\nCambridge University Press / Johns Hopkins\n\n\n1\n\n\n50\n\n\n11\n\n\n0\n\n\n22.0%\n\n\n\n\nMIT Press\n\n\n1\n\n\n170\n\n\n34\n\n\n13\n\n\n20.4%\n\n\n\n\nUniversity of Chicago Press\n\n\n1\n\n\n1,072\n\n\n159\n\n\n261\n\n\n14.8%\n\n\n\n\nNow Publishers\n\n\n1\n\n\n121\n\n\n15\n\n\n7\n\n\n12.4%\n\n\n\n\nOxford University Press\n\n\n2\n\n\n1,153\n\n\n134\n\n\n83\n\n\n11.7%\n\n\n\n\nWiley\n\n\n4\n\n\n1,522\n\n\n93\n\n\n7\n\n\n6.1%\n\n\n\n\nTaylor & Francis\n\n\n3\n\n\n1,063\n\n\n38\n\n\n202\n\n\n3.6%\n\n\n\n\nSAGE\n\n\n8\n\n\n3,407\n\n\n83\n\n\n518\n\n\n2.4%\n\n\n\n\nJohns Hopkins University Press\n\n\n1\n\n\n421\n\n\n5\n\n\n68\n\n\n1.2%\n\n\n\n\nElsevier\n\n\n1\n\n\n722\n\n\n7\n\n\n0\n\n\n1.0%\n\n\n\n\n\n\nCoverage = scored articles ÷ indexed research articles (excluding items too short to be research articles). Several publishers block automated downloads. Coverage for them will stay low until library text-mining access is arranged.\n\n\nCoverage by journal and year"
   },
   {
     "objectID": "index.html#detector-scores",
@@ -67,6 +67,6 @@
     "href": "index.html#explore-by-journal",
     "title": "AI-text detector scores in political science journals",
     "section": "Explore by journal",
-    "text": "Explore by journal\nFilter by subfield, journal and year. The chart and table update together. Each line is one journal, coloured by subfield.\n\n\n\n\n\nSubfield\n\n\n\n\n\n\n\n\nJournal\n\n\n\n\n\n\n\n\nYear\n\n\n\n2023\n\n\n\n2024\n\n\n\n2025\n\n\n\n2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nAggregate data: aggregates.csv (journal × subfield × year cells and roll-ups; suppressed cells have blank values). Roll-ups (subfield, year, overall) include only articles in publishable journal-year cells."
+    "text": "Explore by journal\nFilter by subfield, journal and year. The chart and table update together. Each line is one journal, coloured by subfield.\n\n\n\n\n\nSubfield\n\n\n\n\n\n\n\n\nJournal\n\n\n\n\n\n\n\n\nYear\n\n\n\n2020\n\n\n\n2021\n\n\n\n2022\n\n\n\n2023\n\n\n\n2024\n\n\n\n2025\n\n\n\n2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nAggregate data: aggregates.csv (journal × subfield × year cells and roll-ups; suppressed cells have blank values). Roll-ups (subfield, year, overall) include only articles in publishable journal-year cells."
   }
 ]
