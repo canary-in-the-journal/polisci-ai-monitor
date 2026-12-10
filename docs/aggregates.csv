@@ -6,9 +6,9 @@ journal_year,AJPS,American Journal of Political Science,general,2023,74,68,2,0,1
 journal_year,AJPS,American Journal of Political Science,general,2024,106,60,8,0,31,0.2925,FALSE,0.0061,0.0043,0.0645,0.0645
 journal_year,AJPS,American Journal of Political Science,general,2025,81,64,0,0,12,0.1481,FALSE,0.0162,0.0122,0.1667,0.1667
 journal_year,AJPS,American Journal of Political Science,general,2026,63,58,5,0,2,0.0317,TRUE,,,,
-journal_year,APR,American Politics Research,american,2020,52,0,24,0,0,0,TRUE,,,,
-journal_year,APR,American Politics Research,american,2021,56,1,27,0,1,0.0179,TRUE,,,,
-journal_year,APR,American Politics Research,american,2022,71,2,19,1,2,0.0286,TRUE,,,,
+journal_year,APR,American Politics Research,american,2020,52,0,27,0,0,0,TRUE,,,,
+journal_year,APR,American Politics Research,american,2021,56,1,28,0,1,0.0179,TRUE,,,,
+journal_year,APR,American Politics Research,american,2022,71,2,20,1,2,0.0286,TRUE,,,,
 journal_year,APR,American Politics Research,american,2023,47,0,23,0,0,0,TRUE,,,,
 journal_year,APR,American Politics Research,american,2024,50,2,23,0,2,0.04,TRUE,,,,
 journal_year,APR,American Politics Research,american,2025,54,3,47,0,3,0.0556,TRUE,,,,
@@ -35,15 +35,15 @@ journal_year,CP,Comparative Politics,comparative,2024,24,24,0,0,24,1,FALSE,0,0,0
 journal_year,CP,Comparative Politics,comparative,2025,27,2,19,0,2,0.0741,TRUE,,,,
 journal_year,CP,Comparative Politics,comparative,2026,31,2,29,0,2,0.0645,TRUE,,,,
 journal_year,CPS,Comparative Political Studies,comparative,2020,70,6,28,0,6,0.0857,TRUE,,,,
-journal_year,CPS,Comparative Political Studies,comparative,2021,70,4,20,0,4,0.0571,TRUE,,,,
-journal_year,CPS,Comparative Political Studies,comparative,2022,83,6,31,0,6,0.0723,TRUE,,,,
+journal_year,CPS,Comparative Political Studies,comparative,2021,70,4,21,0,4,0.0571,TRUE,,,,
+journal_year,CPS,Comparative Political Studies,comparative,2022,83,6,32,0,6,0.0723,TRUE,,,,
 journal_year,CPS,Comparative Political Studies,comparative,2023,94,14,29,0,14,0.1489,FALSE,0,0,0,0
-journal_year,CPS,Comparative Political Studies,comparative,2024,96,9,35,0,9,0.0938,TRUE,,,,
+journal_year,CPS,Comparative Political Studies,comparative,2024,96,9,36,0,9,0.0938,TRUE,,,,
 journal_year,CPS,Comparative Political Studies,comparative,2025,84,15,63,0,15,0.1786,FALSE,0.0133,0.0119,0.1333,0.1333
 journal_year,CPS,Comparative Political Studies,comparative,2026,64,10,54,0,10,0.1562,FALSE,0.0103,0.0103,0.1,0.1
 journal_year,EJIR,European Journal of International Relations,ir,2020,47,6,23,0,6,0.1277,TRUE,,,,
 journal_year,EJIR,European Journal of International Relations,ir,2021,37,4,16,0,4,0.1081,TRUE,,,,
-journal_year,EJIR,European Journal of International Relations,ir,2022,49,8,13,0,8,0.1633,TRUE,,,,
+journal_year,EJIR,European Journal of International Relations,ir,2022,49,8,14,0,8,0.1633,TRUE,,,,
 journal_year,EJIR,European Journal of International Relations,ir,2023,45,10,13,0,10,0.2222,FALSE,0,0,0,0
 journal_year,EJIR,European Journal of International Relations,ir,2024,34,4,10,0,4,0.1176,TRUE,,,,
 journal_year,EJIR,European Journal of International Relations,ir,2025,64,10,46,0,10,0.1562,FALSE,0.0136,0.0136,0.1,0.1
@@ -86,7 +86,7 @@ journal_year,ISQ,International Studies Quarterly,ir,2026,108,50,57,0,50,0.463,FA
 journal_year,JCR,Journal of Conflict Resolution,ir,2020,67,6,26,0,6,0.0896,TRUE,,,,
 journal_year,JCR,Journal of Conflict Resolution,ir,2021,45,5,18,0,5,0.1111,TRUE,,,,
 journal_year,JCR,Journal of Conflict Resolution,ir,2022,107,5,42,0,5,0.0467,TRUE,,,,
-journal_year,JCR,Journal of Conflict Resolution,ir,2023,97,6,24,0,6,0.0619,TRUE,,,,
+journal_year,JCR,Journal of Conflict Resolution,ir,2023,97,6,26,0,6,0.0619,TRUE,,,,
 journal_year,JCR,Journal of Conflict Resolution,ir,2024,52,6,20,0,6,0.1154,TRUE,,,,
 journal_year,JCR,Journal of Conflict Resolution,ir,2025,59,6,46,0,6,0.1017,TRUE,,,,
 journal_year,JCR,Journal of Conflict Resolution,ir,2026,55,5,50,0,5,0.0909,TRUE,,,,
@@ -98,17 +98,17 @@ journal_year,JEPS,Journal of Experimental Political Science,methods,2024,20,14,0
 journal_year,JEPS,Journal of Experimental Political Science,methods,2025,31,25,0,2,25,0.8621,FALSE,0.0059,0.0034,0.12,0.12
 journal_year,JEPS,Journal of Experimental Political Science,methods,2026,15,14,0,1,14,1,FALSE,0.0352,0.0237,0.2143,0.2143
 journal_year,JOD,Journal of Democracy,comparative,2020,62,1,37,0,1,0.0161,TRUE,,,,
-journal_year,JOD,Journal of Democracy,comparative,2021,59,0,23,0,0,0,TRUE,,,,
-journal_year,JOD,Journal of Democracy,comparative,2022,60,0,25,0,0,0,TRUE,,,,
+journal_year,JOD,Journal of Democracy,comparative,2021,59,0,24,0,0,0,TRUE,,,,
+journal_year,JOD,Journal of Democracy,comparative,2022,60,0,26,0,0,0,TRUE,,,,
 journal_year,JOD,Journal of Democracy,comparative,2023,63,0,22,0,0,0,TRUE,,,,
-journal_year,JOD,Journal of Democracy,comparative,2024,59,1,27,0,1,0.0169,TRUE,,,,
-journal_year,JOD,Journal of Democracy,comparative,2025,58,2,38,0,2,0.0345,TRUE,,,,
+journal_year,JOD,Journal of Democracy,comparative,2024,59,1,28,0,1,0.0169,TRUE,,,,
+journal_year,JOD,Journal of Democracy,comparative,2025,58,2,39,0,2,0.0345,TRUE,,,,
 journal_year,JOD,Journal of Democracy,comparative,2026,60,4,56,0,4,0.0667,TRUE,,,,
 journal_year,JOP,The Journal of Politics,general,2020,130,123,5,0,123,0.9462,FALSE,0,0,0,0
-journal_year,JOP,The Journal of Politics,general,2021,147,11,54,0,11,0.0748,FALSE,0,0,0,0
-journal_year,JOP,The Journal of Politics,general,2022,179,7,73,0,7,0.0391,TRUE,,,,
-journal_year,JOP,The Journal of Politics,general,2023,119,11,43,0,11,0.0924,FALSE,0,0,0,0
-journal_year,JOP,The Journal of Politics,general,2024,119,14,38,0,14,0.1176,FALSE,0,0,0,0
+journal_year,JOP,The Journal of Politics,general,2021,147,11,56,0,11,0.0748,FALSE,0,0,0,0
+journal_year,JOP,The Journal of Politics,general,2022,179,7,74,0,7,0.0391,TRUE,,,,
+journal_year,JOP,The Journal of Politics,general,2023,119,11,44,0,11,0.0924,FALSE,0,0,0,0
+journal_year,JOP,The Journal of Politics,general,2024,119,14,39,0,14,0.1176,FALSE,0,0,0,0
 journal_year,JOP,The Journal of Politics,general,2025,168,26,129,0,26,0.1548,FALSE,0.0034,0.0034,0.0385,0.0385
 journal_year,JOP,The Journal of Politics,general,2026,210,39,171,0,39,0.1857,FALSE,0.0019,0.0011,0.0769,0.0769
 journal_year,JPP,Journal of Political Philosophy,theory,2020,26,13,0,0,0,0,TRUE,,,,
@@ -136,16 +136,16 @@ journal_year,PA,Political Analysis,methods,2024,22,11,0,0,11,0.5,FALSE,0,0,0,0
 journal_year,PA,Political Analysis,methods,2025,49,38,0,0,38,0.7755,FALSE,0.0214,0.0125,0.1842,0.1842
 journal_year,PA,Political Analysis,methods,2026,34,34,0,0,34,1,FALSE,0.0548,0.0193,0.4118,0.4118
 journal_year,PB,Political Behavior,american,2020,65,45,7,0,45,0.6923,FALSE,0,0,0,0
-journal_year,PB,Political Behavior,american,2021,94,43,12,0,43,0.4574,FALSE,0,0,0,0
-journal_year,PB,Political Behavior,american,2022,75,21,22,0,21,0.28,FALSE,0,0,0,0
-journal_year,PB,Political Behavior,american,2023,57,8,13,0,8,0.1404,TRUE,,,,
+journal_year,PB,Political Behavior,american,2021,94,43,13,0,43,0.4574,FALSE,0,0,0,0
+journal_year,PB,Political Behavior,american,2022,75,21,23,0,21,0.28,FALSE,0,0,0,0
+journal_year,PB,Political Behavior,american,2023,57,8,16,0,8,0.1404,TRUE,,,,
 journal_year,PB,Political Behavior,american,2024,86,23,12,0,23,0.2674,FALSE,5e-4,5e-4,0.0435,0.0435
 journal_year,PB,Political Behavior,american,2025,109,62,25,2,62,0.5794,FALSE,0.002,9e-4,0.0806,0.0806
 journal_year,PB,Political Behavior,american,2026,111,70,39,2,70,0.6422,FALSE,0.0381,0.0102,0.3286,0.3286
-journal_year,PC,Political Communication,american,2020,64,9,21,0,9,0.1406,TRUE,,,,
+journal_year,PC,Political Communication,american,2020,64,9,22,0,9,0.1406,TRUE,,,,
 journal_year,PC,Political Communication,american,2021,25,1,13,0,1,0.04,TRUE,,,,
 journal_year,PC,Political Communication,american,2022,31,2,12,0,2,0.0645,TRUE,,,,
-journal_year,PC,Political Communication,american,2023,57,8,15,0,8,0.1404,TRUE,,,,
+journal_year,PC,Political Communication,american,2023,57,8,16,0,8,0.1404,TRUE,,,,
 journal_year,PC,Political Communication,american,2024,59,8,17,0,8,0.1356,TRUE,,,,
 journal_year,PC,Political Communication,american,2025,51,9,38,0,9,0.1765,TRUE,,,,
 journal_year,PC,Political Communication,american,2026,71,9,62,0,9,0.1268,TRUE,,,,
@@ -163,9 +163,9 @@ journal_year,POQ,Public Opinion Quarterly,american,2023,56,13,5,2,13,0.2407,FALS
 journal_year,POQ,Public Opinion Quarterly,american,2024,64,18,7,2,18,0.2903,FALSE,0,0,0,0
 journal_year,POQ,Public Opinion Quarterly,american,2025,59,18,3,2,18,0.3158,FALSE,0.0115,0.0115,0.0556,0.0556
 journal_year,POQ,Public Opinion Quarterly,american,2026,85,56,26,3,56,0.6829,FALSE,0.0275,0.0073,0.2857,0.2857
-journal_year,PRQ,Political Research Quarterly,general,2020,84,2,34,0,2,0.0238,TRUE,,,,
+journal_year,PRQ,Political Research Quarterly,general,2020,84,2,35,0,2,0.0238,TRUE,,,,
 journal_year,PRQ,Political Research Quarterly,general,2021,78,2,30,0,2,0.0256,TRUE,,,,
-journal_year,PRQ,Political Research Quarterly,general,2022,112,10,45,0,10,0.0893,FALSE,0,0,0,0
+journal_year,PRQ,Political Research Quarterly,general,2022,112,10,46,0,10,0.0893,FALSE,0,0,0,0
 journal_year,PRQ,Political Research Quarterly,general,2023,76,2,39,0,2,0.0263,TRUE,,,,
 journal_year,PRQ,Political Research Quarterly,general,2024,91,1,42,0,1,0.011,TRUE,,,,
 journal_year,PRQ,Political Research Quarterly,general,2025,89,3,71,0,3,0.0337,TRUE,,,,
@@ -177,9 +177,9 @@ journal_year,PSRM,Political Science Research and Methods,methods,2023,55,21,0,0,
 journal_year,PSRM,Political Science Research and Methods,methods,2024,65,20,0,0,20,0.3077,FALSE,0.0022,0.0022,0.05,0.05
 journal_year,PSRM,Political Science Research and Methods,methods,2025,101,86,0,0,86,0.8515,FALSE,0.029,0.0103,0.1512,0.1512
 journal_year,PSRM,Political Science Research and Methods,methods,2026,88,88,0,0,88,1,FALSE,0.0403,0.0089,0.3182,0.3182
-journal_year,PT,Political Theory,theory,2020,48,0,19,0,0,0,TRUE,,,,
+journal_year,PT,Political Theory,theory,2020,48,0,20,0,0,0,TRUE,,,,
 journal_year,PT,Political Theory,theory,2021,27,1,11,0,1,0.037,TRUE,,,,
-journal_year,PT,Political Theory,theory,2022,19,2,5,0,2,0.1053,TRUE,,,,
+journal_year,PT,Political Theory,theory,2022,19,2,6,0,2,0.1053,TRUE,,,,
 journal_year,PT,Political Theory,theory,2023,65,9,21,0,9,0.1385,TRUE,,,,
 journal_year,PT,Political Theory,theory,2024,14,0,6,0,0,0,TRUE,,,,
 journal_year,PT,Political Theory,theory,2025,36,3,29,0,3,0.0833,TRUE,,,,
@@ -192,61 +192,61 @@ journal_year,QJPS,Quarterly Journal of Political Science,general,2024,16,4,0,0,4
 journal_year,QJPS,Quarterly Journal of Political Science,general,2025,16,12,0,0,12,0.75,FALSE,0,0,0,0
 journal_year,QJPS,Quarterly Journal of Political Science,general,2026,18,11,7,0,11,0.6111,FALSE,0.0485,0.0351,0.1818,0.1818
 journal_year,RAP,Research & Politics,general,2020,42,1,16,0,1,0.0238,TRUE,,,,
-journal_year,RAP,Research & Politics,general,2021,43,0,20,0,0,0,TRUE,,,,
+journal_year,RAP,Research & Politics,general,2021,43,0,23,0,0,0,TRUE,,,,
 journal_year,RAP,Research & Politics,general,2022,42,4,14,0,4,0.0952,TRUE,,,,
-journal_year,RAP,Research & Politics,general,2023,58,7,17,0,7,0.1207,TRUE,,,,
+journal_year,RAP,Research & Politics,general,2023,58,7,18,0,7,0.1207,TRUE,,,,
 journal_year,RAP,Research & Politics,general,2024,59,5,22,0,5,0.0847,TRUE,,,,
 journal_year,RAP,Research & Politics,general,2025,52,5,35,0,5,0.0962,TRUE,,,,
 journal_year,RAP,Research & Politics,general,2026,36,6,30,0,6,0.1667,TRUE,,,,
-journal_year,RIO,The Review of International Organizations,ir,2020,33,10,7,1,10,0.3125,FALSE,0,0,0,0
+journal_year,RIO,The Review of International Organizations,ir,2020,33,10,8,1,10,0.3125,FALSE,0,0,0,0
 journal_year,RIO,The Review of International Organizations,ir,2021,37,9,10,0,9,0.2432,TRUE,,,,
 journal_year,RIO,The Review of International Organizations,ir,2022,32,6,7,0,6,0.1875,TRUE,,,,
-journal_year,RIO,The Review of International Organizations,ir,2023,36,9,2,0,9,0.25,TRUE,,,,
+journal_year,RIO,The Review of International Organizations,ir,2023,36,9,3,0,9,0.25,TRUE,,,,
 journal_year,RIO,The Review of International Organizations,ir,2024,55,21,6,0,21,0.3818,FALSE,0,0,0,0
 journal_year,RIO,The Review of International Organizations,ir,2025,34,17,8,1,17,0.5152,FALSE,0.0515,0.0301,0.1765,0.1765
 journal_year,RIO,The Review of International Organizations,ir,2026,43,33,10,0,33,0.7674,FALSE,0.0742,0.0288,0.4545,0.4545
-journal_year,SS,Security Studies,ir,2020,26,1,7,0,1,0.0385,TRUE,,,,
+journal_year,SS,Security Studies,ir,2020,26,1,8,0,1,0.0385,TRUE,,,,
 journal_year,SS,Security Studies,ir,2021,31,2,10,0,2,0.0645,TRUE,,,,
 journal_year,SS,Security Studies,ir,2022,37,0,18,0,0,0,TRUE,,,,
 journal_year,SS,Security Studies,ir,2023,47,2,14,0,2,0.0426,TRUE,,,,
 journal_year,SS,Security Studies,ir,2024,30,0,11,0,0,0,TRUE,,,,
 journal_year,SS,Security Studies,ir,2025,30,3,23,0,3,0.1,TRUE,,,,
 journal_year,SS,Security Studies,ir,2026,29,2,27,0,2,0.069,TRUE,,,,
-journal_year,WEP,West European Politics,comparative,2020,54,5,12,0,5,0.0926,TRUE,,,,
+journal_year,WEP,West European Politics,comparative,2020,54,5,14,0,5,0.0926,TRUE,,,,
 journal_year,WEP,West European Politics,comparative,2021,69,7,24,0,7,0.1014,TRUE,,,,
-journal_year,WEP,West European Politics,comparative,2022,66,9,15,0,9,0.1364,TRUE,,,,
+journal_year,WEP,West European Politics,comparative,2022,66,9,16,0,9,0.1364,TRUE,,,,
 journal_year,WEP,West European Politics,comparative,2023,75,11,19,0,11,0.1467,FALSE,0,0,0,0
 journal_year,WEP,West European Politics,comparative,2024,63,8,22,0,8,0.127,TRUE,,,,
-journal_year,WEP,West European Politics,comparative,2025,79,17,51,0,17,0.2152,FALSE,0.001,0.001,0.0588,0.0588
+journal_year,WEP,West European Politics,comparative,2025,79,17,52,0,17,0.2152,FALSE,0.001,0.001,0.0588,0.0588
 journal_year,WEP,West European Politics,comparative,2026,69,12,57,0,12,0.1739,FALSE,0.05,0.0411,0.25,0.25
 journal_year,WP,World Politics,comparative,2020,19,14,1,0,14,0.7368,FALSE,0,0,0,0
 journal_year,WP,World Politics,comparative,2021,16,1,7,0,1,0.0625,TRUE,,,,
 journal_year,WP,World Politics,comparative,2022,15,1,8,0,1,0.0667,TRUE,,,,
-subfield_year,,,american,2020,281,87,61,4,60,0.2166,FALSE,0,0,0,0
-subfield_year,,,american,2021,257,77,59,4,63,0.249,FALSE,0,0,0,0
-subfield_year,,,american,2022,261,47,58,2,34,0.1313,FALSE,0,0,0,0
-subfield_year,,,american,2023,244,40,57,2,13,0.0537,FALSE,0,0,0,0
+subfield_year,,,american,2020,281,87,65,4,60,0.2166,FALSE,0,0,0,0
+subfield_year,,,american,2021,257,77,61,4,63,0.249,FALSE,0,0,0,0
+subfield_year,,,american,2022,261,47,60,2,34,0.1313,FALSE,0,0,0,0
+subfield_year,,,american,2023,244,40,61,2,13,0.0537,FALSE,0,0,0,0
 subfield_year,,,american,2024,298,69,62,2,41,0.1385,FALSE,3e-4,3e-4,0.0244,0.0244
 subfield_year,,,american,2025,329,141,114,4,80,0.2462,FALSE,0.0041,0.0027,0.075,0.075
 subfield_year,,,american,2026,358,181,172,5,126,0.3569,FALSE,0.0334,0.0065,0.3095,0.3095
-subfield_year,,,comparative,2020,362,102,89,0,42,0.116,FALSE,0,0,0,0
-subfield_year,,,comparative,2021,431,108,86,0,32,0.0742,FALSE,0,0,0,0
-subfield_year,,,comparative,2022,397,89,89,1,23,0.0581,FALSE,0,0,0,0
+subfield_year,,,comparative,2020,362,102,91,0,42,0.116,FALSE,0,0,0,0
+subfield_year,,,comparative,2021,431,108,88,0,32,0.0742,FALSE,0,0,0,0
+subfield_year,,,comparative,2022,397,89,92,1,23,0.0581,FALSE,0,0,0,0
 subfield_year,,,comparative,2023,442,108,85,1,44,0.0998,FALSE,0,0,0,0
-subfield_year,,,comparative,2024,438,116,92,0,24,0.0548,FALSE,0,0,0,0
-subfield_year,,,comparative,2025,480,247,173,0,32,0.0667,FALSE,0.0068,0.0056,0.0938,0.0938
+subfield_year,,,comparative,2024,438,116,94,0,24,0.0548,FALSE,0,0,0,0
+subfield_year,,,comparative,2025,480,247,175,0,32,0.0667,FALSE,0.0068,0.0056,0.0938,0.0938
 subfield_year,,,comparative,2026,490,294,196,0,48,0.098,FALSE,0.0333,0.0123,0.3125,0.3125
-subfield_year,,,general,2020,608,361,71,1,267,0.4399,FALSE,0,0,0,0
-subfield_year,,,general,2021,686,208,124,1,117,0.1708,FALSE,0,0,0,0
-subfield_year,,,general,2022,665,176,142,2,107,0.1614,FALSE,0,0,0,0
-subfield_year,,,general,2023,600,258,107,1,191,0.3189,FALSE,2e-4,2e-4,0.0052,0.0052
-subfield_year,,,general,2024,636,234,111,1,195,0.3071,FALSE,0.0021,0.0012,0.0205,0.0205
+subfield_year,,,general,2020,608,361,72,1,267,0.4399,FALSE,0,0,0,0
+subfield_year,,,general,2021,686,208,129,1,117,0.1708,FALSE,0,0,0,0
+subfield_year,,,general,2022,665,176,144,2,107,0.1614,FALSE,0,0,0,0
+subfield_year,,,general,2023,600,258,109,1,191,0.3189,FALSE,2e-4,2e-4,0.0052,0.0052
+subfield_year,,,general,2024,636,234,112,1,195,0.3071,FALSE,0.0021,0.0012,0.0205,0.0205
 subfield_year,,,general,2025,808,380,238,3,320,0.3975,FALSE,0.0063,0.0018,0.0625,0.0625
 subfield_year,,,general,2026,653,344,308,0,278,0.4257,FALSE,0.0516,0.0091,0.2698,0.2698
-subfield_year,,,ir,2020,426,136,87,3,123,0.2908,FALSE,0,0,0,0
+subfield_year,,,ir,2020,426,136,89,3,123,0.2908,FALSE,0,0,0,0
 subfield_year,,,ir,2021,382,132,75,0,106,0.2775,FALSE,0,0,0,0
-subfield_year,,,ir,2022,436,104,108,1,81,0.1862,FALSE,0,0,0,0
-subfield_year,,,ir,2023,471,104,74,2,71,0.1514,FALSE,0,0,0,0
+subfield_year,,,ir,2022,436,104,109,1,81,0.1862,FALSE,0,0,0,0
+subfield_year,,,ir,2023,471,104,77,2,71,0.1514,FALSE,0,0,0,0
 subfield_year,,,ir,2024,466,139,78,0,125,0.2682,FALSE,0.0022,0.0014,0.04,0.04
 subfield_year,,,ir,2025,406,186,133,1,175,0.4321,FALSE,0.0342,0.0104,0.1886,0.1886
 subfield_year,,,ir,2026,327,135,187,4,125,0.387,FALSE,0.054,0.012,0.336,0.336
@@ -257,57 +257,57 @@ subfield_year,,,methods,2023,122,45,1,2,37,0.3083,FALSE,0,0,0,0
 subfield_year,,,methods,2024,107,45,0,0,45,0.4206,FALSE,0.001,0.001,0.0222,0.0222
 subfield_year,,,methods,2025,181,149,0,2,149,0.8324,FALSE,0.0232,0.0068,0.1544,0.1544
 subfield_year,,,methods,2026,137,136,0,1,136,1,FALSE,0.0434,0.0079,0.3309,0.3309
-subfield_year,,,theory,2020,74,13,19,0,0,0,TRUE,,,,
+subfield_year,,,theory,2020,74,13,20,0,0,0,TRUE,,,,
 subfield_year,,,theory,2021,51,9,11,0,0,0,TRUE,,,,
-subfield_year,,,theory,2022,28,5,6,0,0,0,TRUE,,,,
+subfield_year,,,theory,2022,28,5,7,0,0,0,TRUE,,,,
 subfield_year,,,theory,2023,89,19,21,0,0,0,TRUE,,,,
 subfield_year,,,theory,2024,14,0,6,0,0,0,TRUE,,,,
 subfield_year,,,theory,2025,36,3,29,0,0,0,TRUE,,,,
 subfield_year,,,theory,2026,31,1,30,0,0,0,TRUE,,,,
-year,,,,2020,1872,763,331,10,548,0.2943,FALSE,0,0,0,0
-year,,,,2021,1958,620,359,5,404,0.2069,FALSE,0,0,0.0025,0.0025
-year,,,,2022,1896,453,404,7,265,0.1403,FALSE,0,0,0,0
-year,,,,2023,1968,574,345,8,356,0.1816,FALSE,1e-4,1e-4,0.0028,0.0028
-year,,,,2024,1959,603,349,3,430,0.2198,FALSE,0.0017,7e-4,0.0256,0.0256
-year,,,,2025,2240,1106,687,10,756,0.339,FALSE,0.0159,0.0029,0.1124,0.1124
+year,,,,2020,1872,763,341,10,548,0.2943,FALSE,0,0,0,0
+year,,,,2021,1958,620,368,5,404,0.2069,FALSE,0,0,0.0025,0.0025
+year,,,,2022,1896,453,413,7,265,0.1403,FALSE,0,0,0,0
+year,,,,2023,1968,574,354,8,356,0.1816,FALSE,1e-4,1e-4,0.0028,0.0028
+year,,,,2024,1959,603,352,3,430,0.2198,FALSE,0.0017,7e-4,0.0256,0.0256
+year,,,,2025,2240,1106,689,10,756,0.339,FALSE,0.0159,0.0029,0.1124,0.1124
 year,,,,2026,1996,1091,893,10,713,0.359,FALSE,0.046,0.0046,0.3029,0.3029
 journal_all,AJPS,American Journal of Political Science,general,,561,468,19,0,59,0.1052,FALSE,0.0065,0.0034,0.0678,0.0678
-journal_all,APR,American Politics Research,american,,374,9,206,1,0,0,TRUE,,,,
+journal_all,APR,American Politics Research,american,,374,9,211,1,0,0,TRUE,,,,
 journal_all,APSR,American Political Science Review,general,,790,545,21,8,545,0.6969,FALSE,0.008,0.0025,0.044,0.044
 journal_all,BJPS,British Journal of Political Science,general,,576,268,12,1,268,0.4661,FALSE,0.013,0.0038,0.097,0.097
 journal_all,CP,Comparative Politics,comparative,,202,130,58,2,126,0.63,FALSE,0,0,0,0
-journal_all,CPS,Comparative Political Studies,comparative,,561,64,260,0,39,0.0695,FALSE,0.0077,0.0052,0.0769,0.0769
-journal_all,EJIR,European Journal of International Relations,ir,,309,45,151,0,20,0.0647,FALSE,0.0068,0.0068,0.05,0.05
+journal_all,CPS,Comparative Political Studies,comparative,,561,64,263,0,39,0.0695,FALSE,0.0077,0.0052,0.0769,0.0769
+journal_all,EJIR,European Journal of International Relations,ir,,309,45,152,0,20,0.0647,FALSE,0.0068,0.0068,0.05,0.05
 journal_all,EJPR,European Journal of Political Research,comparative,,609,414,9,0,26,0.0427,FALSE,0.0344,0.0126,0.4231,0.4231
 journal_all,ES,Electoral Studies,comparative,,722,363,39,0,0,0,TRUE,,,,
 journal_all,IO,International Organization,ir,,245,184,3,1,176,0.7213,FALSE,0.0278,0.0106,0.0909,0.0909
 journal_all,IS,International Security,ir,,170,53,42,8,29,0.179,FALSE,0,0,0,0
 journal_all,ISQ,International Studies Quarterly,ir,,726,297,111,0,297,0.4091,FALSE,0.0139,0.0035,0.1178,0.1178
-journal_all,JCR,Journal of Conflict Resolution,ir,,482,39,226,0,0,0,TRUE,,,,
+journal_all,JCR,Journal of Conflict Resolution,ir,,482,39,228,0,0,0,TRUE,,,,
 journal_all,JEPS,Journal of Experimental Political Science,methods,,186,84,1,8,64,0.3596,FALSE,0.01,0.0055,0.0938,0.0938
-journal_all,JOD,Journal of Democracy,comparative,,421,8,228,0,0,0,TRUE,,,,
-journal_all,JOP,The Journal of Politics,general,,1072,231,513,0,224,0.209,FALSE,7e-4,4e-4,0.0179,0.0179
+journal_all,JOD,Journal of Democracy,comparative,,421,8,232,0,0,0,TRUE,,,,
+journal_all,JOP,The Journal of Politics,general,,1072,231,518,0,224,0.209,FALSE,7e-4,4e-4,0.0179,0.0179
 journal_all,JPP,Journal of Political Philosophy,theory,,83,34,1,0,0,0,TRUE,,,,
 journal_all,JPR,Journal of Peace Research,ir,,482,203,49,0,203,0.4212,FALSE,0.0024,0.0011,0.0493,0.0493
 journal_all,LSQ,Legislative Studies Quarterly,american,,271,162,13,1,0,0,TRUE,,,,
 journal_all,PA,Political Analysis,methods,,257,187,2,0,179,0.6965,FALSE,0.0151,0.0048,0.1229,0.1229
-journal_all,PB,Political Behavior,american,,597,272,130,4,264,0.4452,FALSE,0.0106,0.0029,0.1098,0.1098
-journal_all,PC,Political Communication,american,,358,46,178,0,0,0,TRUE,,,,
+journal_all,PB,Political Behavior,american,,597,272,135,4,264,0.4452,FALSE,0.0106,0.0029,0.1098,0.1098
+journal_all,PC,Political Communication,american,,358,46,180,0,0,0,TRUE,,,,
 journal_all,POP,Perspectives on Politics,general,,577,346,15,0,346,0.5997,FALSE,0.0229,0.0059,0.1156,0.1156
 journal_all,POQ,Public Opinion Quarterly,american,,428,153,56,17,153,0.3723,FALSE,0.0114,0.0031,0.1111,0.1111
-journal_all,PRQ,Political Research Quarterly,general,,627,22,356,0,10,0.0159,FALSE,0,0,0,0
+journal_all,PRQ,Political Research Quarterly,general,,627,22,358,0,10,0.0159,FALSE,0,0,0,0
 journal_all,PSRM,Political Science Research and Methods,methods,,485,286,7,0,286,0.5897,FALSE,0.0213,0.0043,0.1469,0.1469
-journal_all,PT,Political Theory,theory,,240,16,121,0,0,0,TRUE,,,,
+journal_all,PT,Political Theory,theory,,240,16,123,0,0,0,TRUE,,,,
 journal_all,QJPS,Quarterly Journal of Political Science,general,,121,53,11,0,23,0.1901,FALSE,0.0232,0.0172,0.087,0.087
-journal_all,RAP,Research & Politics,general,,332,28,154,0,0,0,TRUE,,,,
-journal_all,RIO,The Review of International Organizations,ir,,270,105,50,2,81,0.3022,FALSE,0.041,0.0137,0.2222,0.2222
-journal_all,SS,Security Studies,ir,,230,10,110,0,0,0,TRUE,,,,
-journal_all,WEP,West European Politics,comparative,,475,69,200,0,40,0.0842,FALSE,0.0155,0.0125,0.1,0.1
+journal_all,RAP,Research & Politics,general,,332,28,158,0,0,0,TRUE,,,,
+journal_all,RIO,The Review of International Organizations,ir,,270,105,52,2,81,0.3022,FALSE,0.041,0.0137,0.2222,0.2222
+journal_all,SS,Security Studies,ir,,230,10,111,0,0,0,TRUE,,,,
+journal_all,WEP,West European Politics,comparative,,475,69,204,0,40,0.0842,FALSE,0.0155,0.0125,0.1,0.1
 journal_all,WP,World Politics,comparative,,50,16,16,0,14,0.28,FALSE,0,0,0,0
-subfield_all,,,american,,2028,642,583,23,417,0.208,FALSE,0.0109,0.0022,0.1103,0.1103
-subfield_all,,,comparative,,3040,1064,810,2,245,0.0806,FALSE,0.0074,0.0026,0.0735,0.0735
-subfield_all,,,general,,4656,1961,1101,9,1475,0.3174,FALSE,0.0114,0.0018,0.0678,0.0678
-subfield_all,,,ir,,2914,936,742,11,806,0.2776,FALSE,0.0161,0.003,0.0993,0.0993
+subfield_all,,,american,,2028,642,595,23,417,0.208,FALSE,0.0109,0.0022,0.1103,0.1103
+subfield_all,,,comparative,,3040,1064,821,2,245,0.0806,FALSE,0.0074,0.0026,0.0735,0.0735
+subfield_all,,,general,,4656,1961,1112,9,1475,0.3174,FALSE,0.0114,0.0018,0.0678,0.0678
+subfield_all,,,ir,,2914,936,748,11,806,0.2776,FALSE,0.0161,0.003,0.0993,0.0993
 subfield_all,,,methods,,928,557,10,8,529,0.575,FALSE,0.0178,0.0029,0.1323,0.1323
-subfield_all,,,theory,,323,50,122,0,0,0,TRUE,,,,
-all,,,,,13889,5210,3368,53,3472,0.2509,FALSE,0.0131,0.0012,0.0904,0.0904
+subfield_all,,,theory,,323,50,124,0,0,0,TRUE,,,,
+all,,,,,13889,5210,3410,53,3472,0.2509,FALSE,0.0131,0.0012,0.0904,0.0904
